@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}Tasks | StudyTasks{% endblock %}
+{% block content %}
+<h1>My Tasks</h1>
+<form class="add" method="post">
+  <input type="text" name="title" placeholder="Add a new task..." required>
+  <button type="submit">Add</button>
+</form>
+<ul class="tasks">
+  {% for t in tasks %}
+  <li class="{{ 'done' if t.done }}">
+    <span>{{ t.title }}</span>
+    <div class="actions">
+      <form method="post" action="{{ url_for('toggle_task', index=loop.index0) }}">
+        <button type="submit">{{ 'Undo' if t.done else 'Done' }}</button>
+      </form>
+      <form method="post" action="{{ url_for('delete_task', index=loop.index0) }}">
+        <button type="submit" class="danger">Delete</button>
+      </form>
+    </div>
+  </li>
+  {% else %}
+  <li class="empty">No tasks yet. Add one above.</li>
+  {% endfor %}
+</ul>
+{% endblock %}

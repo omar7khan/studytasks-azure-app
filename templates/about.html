@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}About | StudyTasks{% endblock %}
+{% block content %}
+<h1>About this project</h1>
+<p>StudyTasks was built for the Cloud Computing assignment
+   <em>Web Application Deployment Using GitHub and Azure App Service</em>.</p>
+<h2>How it is deployed</h2>
+<ol>
+  <li>Source code is stored in a GitHub repository.</li>
+  <li>Azure App Service Deployment Center created a GitHub Actions workflow.</li>
+  <li>Every push to the <code>main</code> branch builds and deploys the app automatically.</li>
+</ol>
+<h2>Technology</h2>
+<ul>
+  <li>Python 3.12 + Flask</li>
+  <li>Gunicorn (production server on Azure)</li>
+  <li>Azure App Service (Linux, Free F1 plan)</li>
+</ul>
+{% endblock %}

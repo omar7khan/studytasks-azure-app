@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}Home | StudyTasks{% endblock %}
+{% block content %}
+<section class="hero">
+  <h1>Welcome to StudyTasks</h1>
+  <p>A simple task manager for students, built with Python Flask.</p>
+  <a class="button" href="{{ url_for('task_list') }}">Open my tasks</a>
+</section>
+<section class="stats">
+  <div class="card"><span class="num">{{ total }}</span><span>Total tasks</span></div>
+  <div class="card"><span class="num">{{ pending }}</span><span>Pending</span></div>
+  <div class="card"><span class="num">{{ total - pending }}</span><span>Completed</span></div>
+</section>
+{% endblock %}

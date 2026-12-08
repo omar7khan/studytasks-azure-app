@@ -1,0 +1,24 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; background: #f4f6fb; color: #1f2937; }
+header { display: flex; justify-content: space-between; align-items: center; padding: 16px 32px; background: #1e3a8a; color: #fff; }
+.brand { font-size: 1.4rem; font-weight: 700; }
+nav a { color: #dbeafe; margin-left: 20px; text-decoration: none; font-weight: 600; }
+nav a:hover { color: #fff; }
+main { max-width: 800px; margin: 40px auto; padding: 0 20px; min-height: 60vh; }
+footer { text-align: center; padding: 20px; color: #6b7280; font-size: .9rem; }
+.hero { text-align: center; padding: 40px 0; }
+.hero h1 { font-size: 2.2rem; margin-bottom: 8px; }
+.button { display: inline-block; margin-top: 16px; padding: 12px 24px; background: #2563eb; color: #fff; border-radius: 8px; text-decoration: none; }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.card { background: #fff; border-radius: 12px; padding: 24px; text-align: center; box-shadow: 0 2px 8px rgba(0,0,0,.06); display: flex; flex-direction: column; }
+.num { font-size: 2rem; font-weight: 700; color: #2563eb; }
+.add { display: flex; gap: 8px; margin-bottom: 20px; }
+.add input { flex: 1; padding: 10px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 1rem; }
+button { padding: 8px 16px; border: none; border-radius: 8px; background: #2563eb; color: #fff; cursor: pointer; }
+button.danger { background: #dc2626; }
+.tasks { list-style: none; padding: 0; }
+.tasks li { display: flex; justify-content: space-between; align-items: center; background: #fff; padding: 12px 16px; margin-bottom: 8px; border-radius: 8px; box-shadow: 0 1px 4px rgba(0,0,0,.05); }
+.tasks li.done span { text-decoration: line-through; color: #9ca3af; }
+.tasks li.empty { color: #6b7280; justify-content: center; }
+.actions { display: flex; gap: 6px; }
+.actions form { margin: 0; }
